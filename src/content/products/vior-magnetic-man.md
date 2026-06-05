@@ -1,31 +1,44 @@
 ---
 title: "VIOR Magnetic Man"
-description: "Aroma sebagai daya tarik halus; bukan berisik, tapi membuat orang memperhatikan."
+description: "Extrait de Parfum untuk pria yang ingin menjadi pusat gravitasi — magnetik, bold, dan tidak bisa diabaikan."
 brand: "VIOR"
 product: "Magnetic Man"
 image: "vior_magnetic_man.png"
-primary_keyword: "parfum pria wangi tahan lama"
+price: "Rp 349.000 / 100ml"
+shopeeUrl: "https://s.shopee.co.id/7VDIyYovCX"
+primary_keyword: "parfum pria magnetic"
 ---
 
 # VIOR Magnetic Man
 
-Aroma sebagai daya tarik halus; bukan berisik, tapi membuat orang memperhatikan.
+Untuk pria yang masuk ke ruangan dan langsung menjadi gravitasi — orang bergerak ke arahnya, bukan sebaliknya.
 
-## Karakter positioning
+## Karakter Aroma
 
-Produk ini diposisikan untuk pria yang ingin membangun kesan melalui aroma, bukan sekadar memakai parfum.
+VIOR Magnetic Man adalah aroma yang **bold, kompleks, dan assertive**. Bukan sekadar bersih — tapi berkarakter kuat dengan sillage yang terasa tanpa perlu disemprot berlebihan.
 
-## Cocok untuk
+Opening yang kuat dan maskulin mengalir ke heart notes yang woody dan spicy — sebelum menetap di base notes yang dalam dan persistent.
 
-- pria 18–35 tahun
-- daily grooming
-- first impression
-- gaya clean dan maskulin
+## Untuk Siapa?
 
-## Keyword target
+Magnetic Man cocok untuk pria yang:
+- Membangun **personal brand yang kuat** di lingkungan kompetitif
+- Ingin aroma yang berbicara tentang **kepercayaan diri dan dominasi yang tenang**
+- Di posisi leadership, sales, atau apapun yang membutuhkan presence yang kuat
+- Tidak takut menjadi pusat perhatian
 
-parfum pria wangi tahan lama, parfum pria magnetic
+## Momen Terbaik
 
-## Soft CTA
+- **Networking events** — aroma yang langsung membangun kredibilitas
+- **Presentasi dan pitching** — presence yang kuat sebelum mulai berbicara
+- **Semi-formal occasions** — powerful tapi tidak berlebihan
 
-Kalau karakter aromanya sesuai dengan kebutuhan kamu, produk ini bisa diarahkan ke halaman Shopee brand.
+## Perbandingan di Koleksi VIOR
+
+| | Desired Man | Magnetic Man | Wanted Man |
+|---|---|---|---|
+| Karakter | Warm, seduktif | Magnetik, bold | Powerful, statement |
+| Momen | Date · Sosial | Networking · Formal | Premium events |
+| Intensity | ★★★☆☆ | ★★★★☆ | ★★★★★ |
+
+Baca lebih lanjut tentang [filosofi VIOR →](/vior/)

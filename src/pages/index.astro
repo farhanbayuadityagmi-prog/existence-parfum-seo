@@ -3,84 +3,178 @@ import BaseLayout from '../layouts/BaseLayout.astro';
 const schema = {
   "@context": "https://schema.org",
   "@type": "WebSite",
-  "name": "Existence Parfum",
-  "url": "https://existence-parfum.pages.dev",
+  "name": "Indonesian Parfum House — EXISTENCE · VIOR · SPL",
+  "url": "https://existence-parfum-seo.pages.dev",
+  "description": "Tiga brand Extrait de Parfum Indonesia untuk tiga tipe pria. Clean, maskulin, tahan lama. Rp 349k/100ml.",
   "potentialAction": {
     "@type": "SearchAction",
-    "target": "https://existence-parfum.pages.dev/?q={search_term_string}",
+    "target": "https://existence-parfum-seo.pages.dev/?q={search_term_string}",
     "query-input": "required name=search_term_string"
   }
 };
 ---
 <BaseLayout
-  title="Parfum Pria Terbaik — Panduan Lengkap Memilih Aroma yang Tepat"
-  description="Panduan parfum pria untuk aroma clean, maskulin, dan tahan lama. Temukan parfum yang sesuai gaya, situasi, dan kepribadianmu."
+  title="Parfum Pria Extrait de Parfum Indonesia — EXISTENCE · VIOR · SPL"
+  description="Tiga brand Extrait de Parfum pria Indonesia. EXISTENCE untuk pria emosional, VIOR untuk pria aspirasional, SPL untuk pria analitis. Rp 349k/100ml di Shopee."
   schema={schema}
 >
-  <section class="hero">
-    <h1>Parfum Pria: Aroma yang Membangun Kesan, Bukan Sekadar Wangi</h1>
-    <p class="lead">Pria yang diingat bukan hanya karena penampilannya. Aroma yang tepat adalah detail kecil yang bicara sebelum kamu membuka mulut.</p>
+
+  <!-- HERO -->
+  <section class="hero" style="text-align:center;padding:72px 0 48px">
+    <p style="font-size:11px;letter-spacing:0.3em;color:var(--gold);font-family:sans-serif;text-transform:uppercase;margin-bottom:16px">
+      EXISTENCE · VIOR · SPL — Extrait de Parfum Indonesia
+    </p>
+    <h1 style="font-size:2.8rem;line-height:1.2;max-width:720px;margin:0 auto 20px">
+      Tiga Brand. Satu Keyakinan:<br/>
+      <em style="color:var(--gold);font-style:normal">Pria Indonesia Layak Parfum Kelas Dunia</em>
+    </h1>
+    <p style="font-size:1.1rem;color:var(--text2);max-width:560px;margin:0 auto 36px">
+      Bukan sekadar wangi. Kami membangun tiga karakter berbeda — karena pria yang berbeda butuh aroma yang berbeda.
+      Semua Extrait de Parfum. Semua Rp 349k/100ml.
+    </p>
+    <p style="font-size:13px;color:var(--text2);font-family:sans-serif">
+      ↓ Temukan brand yang paling mencerminkan kamu
+    </p>
   </section>
 
   <hr />
 
+  <!-- 3 BRAND CARDS -->
   <section>
-    <h2>Cari berdasarkan kebutuhanmu</h2>
+    <p style="font-size:11px;letter-spacing:0.2em;color:var(--gold);font-family:sans-serif;text-transform:uppercase;margin-bottom:6px;text-align:center">Pilih Brand Kamu</p>
+    <h2 style="text-align:center;margin-bottom:6px">Siapa Kamu Sebenarnya?</h2>
+    <p style="text-align:center;color:var(--text2);margin-bottom:36px;font-size:15px">
+      Tiga brand kami dirancang untuk tiga cara berpikir yang berbeda — bukan tiga produk yang sama.
+    </p>
+
+    <div class="card-grid" style="grid-template-columns:repeat(auto-fill,minmax(280px,1fr));gap:24px">
+
+      <!-- EXISTENCE -->
+      <div class="product-card" style="border-color:#c9a84c33;padding:32px">
+        <p style="font-size:10px;letter-spacing:0.2em;color:var(--gold);font-family:sans-serif;margin-bottom:12px;text-transform:uppercase">
+          EXISTENCE · Warm · Emotional
+        </p>
+        <h3 style="font-size:1.4rem;margin:0 0 16px;color:var(--gold)">Untuk pria yang ingin <em style="font-style:normal">diingat</em></h3>
+        <p style="font-size:15px;color:var(--text2);margin-bottom:20px">
+          Kamu beli parfum bukan karena data — tapi karena rasa. EXISTENCE dibangun untuk pria yang percaya
+          bahwa kehadiran adalah seni. Warm, personal, magnetic.
+        </p>
+        <p style="font-size:13px;color:var(--text2);margin-bottom:24px">
+          <strong style="color:var(--text)">Charisma · Calm Men · Gentleman's Signature</strong>
+        </p>
+        <a class="btn" href="/existence/" style="width:100%;display:block;text-align:center">Jelajahi EXISTENCE →</a>
+      </div>
+
+      <!-- VIOR -->
+      <div class="product-card" style="border-color:#aaaaaa33;padding:32px">
+        <p style="font-size:10px;letter-spacing:0.2em;color:#aaa;font-family:sans-serif;margin-bottom:12px;text-transform:uppercase">
+          VIOR · Cold Luxury · Aspirational
+        </p>
+        <h3 style="font-size:1.4rem;margin:0 0 16px;color:#ccc">Untuk pria yang ingin <em style="font-style:normal">dihormati</em></h3>
+        <p style="font-size:15px;color:var(--text2);margin-bottom:20px">
+          Kamu membangun status lewat detail yang tidak terlihat. VIOR adalah pilihan pria yang tahu
+          bahwa luxury bukan soal harga — tapi soal presisi dan kontrol.
+        </p>
+        <p style="font-size:13px;color:var(--text2);margin-bottom:24px">
+          <strong style="color:var(--text)">Desired Man · Magnetic Man · Wanted Man</strong>
+        </p>
+        <a class="btn" href="/vior/" style="width:100%;display:block;text-align:center;background:#222;color:#ccc;border:1px solid #444">Jelajahi VIOR →</a>
+      </div>
+
+      <!-- SPL -->
+      <div class="product-card" style="border-color:#4a6fa533;padding:32px">
+        <p style="font-size:10px;letter-spacing:0.2em;color:#6a9fd8;font-family:sans-serif;margin-bottom:12px;text-transform:uppercase">
+          SPL · Analytical · Data-Driven
+        </p>
+        <h3 style="font-size:1.4rem;margin:0 0 16px;color:#8ab4e8">Untuk pria yang ingin <em style="font-style:normal">yakin</em></h3>
+        <p style="font-size:15px;color:var(--text2);margin-bottom:20px">
+          Kamu tidak beli sebelum mengerti. SPL dirancang untuk pria yang ingin tahu <em>kenapa</em> sebuah
+          aroma bekerja — bukan hanya <em>apakah</em> ia bekerja.
+        </p>
+        <p style="font-size:13px;color:var(--text2);margin-bottom:24px">
+          <strong style="color:var(--text)">UNFADE · UNFORGETTABLE · UNREAL</strong>
+        </p>
+        <a class="btn" href="/spl/" style="width:100%;display:block;text-align:center;background:#0d1f3c;color:#8ab4e8;border:1px solid #2a4a7a">Jelajahi SPL →</a>
+      </div>
+
+    </div>
+  </section>
+
+  <hr />
+
+  <!-- STORY: Mengapa 3 Brand -->
+  <section style="max-width:680px;margin:0 auto;padding:40px 0">
+    <p style="font-size:11px;letter-spacing:0.2em;color:var(--gold);font-family:sans-serif;text-transform:uppercase;margin-bottom:12px">The Story</p>
+    <h2 style="font-size:1.7rem;margin-bottom:20px;color:var(--text)">Kenapa Kami Membangun Tiga Brand, Bukan Satu?</h2>
+    <p>
+      Sebagian besar brand parfum memaksamu masuk ke dalam satu kotak. Mereka bikin satu aroma,
+      lalu pasarkan ke semua orang. Hasilnya? Tidak ada yang benar-benar merasa cocok.
+    </p>
+    <p>
+      Kami percaya pria berbeda — cara mereka membuat keputusan berbeda, cara mereka ingin dilihat berbeda,
+      cara mereka memilih parfum berbeda.
+    </p>
+    <div class="card" style="margin:24px 0">
+      <p style="margin:0 0 12px"><strong>EXISTENCE</strong> lahir dari percakapan. Dari storytelling. Untuk pria yang membeli karena ia <em>merasakan sesuatu</em>.</p>
+      <p style="margin:0 0 12px"><strong>VIOR</strong> lahir dari diam. Dari presisi. Untuk pria yang membeli karena ia membangun <em>citra yang tepat</em>.</p>
+      <p style="margin:0"><strong>SPL</strong> lahir dari angka. Dari formula. Untuk pria yang membeli karena ia <em>memahami cara kerjanya</em>.</p>
+    </div>
+    <p>
+      Tiga brand. Tiga kepribadian. Satu standar: <strong>Extrait de Parfum, konsentrasi tertinggi, tahan 8–14 jam.</strong>
+      Harga sama: Rp 349.000/100ml.
+    </p>
+  </section>
+
+  <hr />
+
+  <!-- PARFUM PRIA GUIDE (SEO section) -->
+  <section>
+    <h2 style="text-align:center">Panduan Parfum Pria</h2>
+    <p style="text-align:center;color:var(--text2);margin-bottom:28px;font-size:15px">Baca sebelum beli. Karena parfum yang salah lebih buruk dari tidak pakai parfum sama sekali.</p>
     <div class="card-grid">
       <div class="product-card">
         <h3><a href="/parfum-pria/tahan-lama/">Parfum Pria Tahan Lama</a></h3>
-        <p>Rekomendasi parfum extrait de parfum yang aromasnya bertahan seharian tanpa perlu semprot ulang.</p>
+        <p>Konsentrasi, titik semprot, cara simpan — tiga faktor yang menentukan apakah parfummu bertahan atau menghilang dalam 2 jam.</p>
       </div>
       <div class="product-card">
-        <h3><a href="/parfum-pria/terbaik/">Parfum Pria Terbaik</a></h3>
-        <p>Pilihan parfum pria terbaik yang banyak direkomendasikan untuk pria Indonesia modern.</p>
+        <h3><a href="/parfum-pria/terbaik/">Parfum Pria Terbaik 2025</a></h3>
+        <p>Rekomendasi berdasarkan situasi nyata: kantor, harian, kencan, dan acara formal. Bukan sekedar nama besar.</p>
       </div>
       <div class="product-card">
-        <h3><a href="/parfum-pria/disukai-wanita/">Parfum Pria yang Disukai Wanita</a></h3>
-        <p>Aroma clean dan maskulin yang memberi kesan nyaman, tidak berlebihan, dan mudah diingat.</p>
+        <h3><a href="/parfum-pria/disukai-wanita/">Parfum yang Disukai Wanita</a></h3>
+        <p>Aroma yang memberi kesan clean, hangat, dan mudah diingat — bukan yang paling kuat, tapi yang paling tepat.</p>
       </div>
       <div class="product-card">
-        <h3><a href="/parfum-pria/segar-dan-kalem/">Parfum Pria Segar dan Kalem</a></h3>
-        <p>Pilihan untuk kamu yang ingin aroma ringan, rapi, dan cocok dipakai dari pagi hingga malam.</p>
+        <h3><a href="/parfum-pria/segar-dan-kalem/">Parfum Segar dan Kalem</a></h3>
+        <p>Pilihan ringan untuk iklim tropis Indonesia. Rapi dari pagi sampai malam tanpa berlebihan.</p>
       </div>
     </div>
   </section>
 
+  <!-- ARTIKEL -->
   <section>
-    <h2>Produk unggulan</h2>
-    <div class="card-grid">
-      <div class="product-card">
-        <img src="/images/products/existence_charisma.png" alt="Existence Charisma Extrait de Parfum" loading="lazy" />
-        <h3><a href="/products/existence-charisma/">Existence Charisma</a></h3>
-        <p>The Essence of Magnetic Presence. Aroma clean, tenang, dan maskulin.</p>
-      </div>
-      <div class="product-card">
-        <img src="/images/products/existence_calm_men.png" alt="Existence Calm Men Extrait de Parfum" loading="lazy" />
-        <h3><a href="/products/existence-calm-men/">Existence Calm Men</a></h3>
-        <p>Aroma kalem untuk pria yang ingin terlihat tenang, bersih, dan terkendali.</p>
-      </div>
-      <div class="product-card">
-        <img src="/images/products/vior_desired_man.png" alt="VIOR Desired Man Extrait de Parfum" loading="lazy" />
-        <h3><a href="/products/vior-desired-man/">VIOR Desired Man</a></h3>
-        <p>Untuk pria yang ingin terasa lebih desirable lewat detail kecil yang rapi.</p>
-      </div>
-    </div>
-    <p style="text-align:center;margin-top:8px"><a href="/products/">Lihat semua produk →</a></p>
-  </section>
-
-  <section>
-    <h2>Artikel terbaru</h2>
+    <h2>Artikel Terbaru</h2>
     <ul>
       <li><a href="/blog/cara-pakai-parfum-agar-tahan-lama/">Cara Pakai Parfum agar Tahan Lama untuk Pria</a></li>
-      <li><a href="/blog/parfum-pria-tahan-lama-24-jam/">Parfum Pria Tahan Lama 24 Jam: Apakah Itu Mungkin?</a></li>
+      <li><a href="/blog/parfum-pria-tahan-lama-24-jam/">Parfum Pria Tahan Lama 24 Jam: Realita vs Ekspektasi</a></li>
       <li><a href="/blog/parfum-pria-terbaik-2025/">Parfum Pria Terbaik 2025: Pilihan untuk Berbagai Situasi</a></li>
       <li><a href="/blog/parfum-pria-kalem/">Parfum Pria Kalem: Aroma untuk Kesan Tenang dan Rapi</a></li>
     </ul>
   </section>
 
+  <!-- FINAL CTA -->
   <div class="cta-box">
-    <h2 style="color:var(--gold);margin-top:0">Temukan parfummu di Shopee</h2>
-    <p>Extrait de Parfum konsentrasi tinggi. Tahan lama, original, dan dikemas dengan rapi.</p>
-    <a class="btn" href="https://shopee.co.id/existenceperfume" target="_blank" rel="noopener">Lihat di Shopee →</a>
+    <p style="font-size:11px;letter-spacing:0.2em;color:var(--gold);font-family:sans-serif;margin-bottom:12px">TIGA BRAND · SATU STANDAR</p>
+    <h2 style="color:var(--gold);margin-top:0">Mulai dari yang Paling Terasa seperti Kamu</h2>
+    <p>EXISTENCE, VIOR, atau SPL — semuanya Extrait de Parfum, semua Rp 349k. Perbedaannya adalah karakter yang kamu proyeksikan.</p>
+    <div style="display:flex;gap:12px;justify-content:center;flex-wrap:wrap">
+      <a class="btn" href="https://shopee.co.id/existenceperfumery" target="_blank" rel="noopener">EXISTENCE →</a>
+      <a class="btn" href="https://s.shopee.co.id/7VDIyYovCX" target="_blank" rel="noopener" style="background:#222;color:#ccc;border:1px solid #444">VIOR →</a>
+      <a class="btn" href="https://s.shopee.co.id/7KuLmCF1hF" target="_blank" rel="noopener" style="background:#0d1f3c;color:#8ab4e8;border:1px solid #2a4a7a">SPL →</a>
+    </div>
+    <p style="font-size:11px;color:var(--text2);margin-top:14px;font-family:sans-serif">
+      Extrait de Parfum · Original · Dikirim hari ini
+    </p>
   </div>
+
 </BaseLayout>

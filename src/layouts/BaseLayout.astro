@@ -37,6 +37,7 @@ const defaultOg = `${siteUrl}/images/og-default.jpg`;
     <meta name="twitter:image" content={ogImage ?? defaultOg} />
 
     <title>{title}</title>
+    <meta name="google-site-verification" content="-3iG13Iglew9QzlR7H8xKlpv9OuT5ZzpqlzvM3yP0SU" />
 
     <!-- JSON-LD Schema -->
     {schema && <script type="application/ld+json" set:html={JSON.stringify(schema)} />}
@@ -144,12 +145,14 @@ const defaultOg = `${siteUrl}/images/og-default.jpg`;
   <body>
     <nav>
       <div class="nav-inner">
-        <a href="/" class="nav-brand">EXISTENCE</a>
+        <a href="/" class="nav-brand">EXISTENCE<span style="color:var(--text2);font-weight:400;letter-spacing:0.05em;font-size:11px"> · VIOR · SPL</span></a>
         <ul class="nav-links">
+          <li><a href="/existence/">EXISTENCE</a></li>
+          <li><a href="/vior/">VIOR</a></li>
+          <li><a href="/spl/">SPL</a></li>
           <li><a href="/parfum-pria/">Parfum Pria</a></li>
-          <li><a href="/parfum-pria/tahan-lama/">Tahan Lama</a></li>
-          <li><a href="/parfum-pria/terbaik/">Terbaik</a></li>
           <li><a href="/blog/">Blog</a></li>
+          <li><a href="https://shopee.co.id/existenceperfumery" target="_blank" rel="noopener" style="color:var(--gold);font-weight:700">Beli →</a></li>
         </ul>
       </div>
     </nav>
@@ -159,11 +162,20 @@ const defaultOg = `${siteUrl}/images/og-default.jpg`;
     </main>
 
     <footer>
-      <div class="footer-inner">
+      <div class="footer-inner" style="grid-template-columns:1fr 1fr 1fr 1fr">
         <div class="footer-brand">
-          <strong style="color:var(--gold);font-family:sans-serif;letter-spacing:0.1em;">EXISTENCE</strong><br />
-          Extrait de Parfum untuk pria yang ingin hadir lebih berkesan.<br /><br />
-          <em>"Existence is not something you argue for. It's something you demonstrate."</em>
+          <strong style="color:var(--gold);font-family:sans-serif;letter-spacing:0.1em;">Indonesian Parfum House</strong><br /><br />
+          Tiga brand. Satu filosofi:<br />
+          <em>Pria Indonesia layak parfum berkualitas dunia.</em><br /><br />
+          <span style="font-size:12px">Extrait de Parfum · Rp 349k/100ml</span>
+        </div>
+        <div class="footer-nav">
+          <h4>Brand</h4>
+          <ul>
+            <li><a href="/existence/">EXISTENCE</a></li>
+            <li><a href="/vior/">VIOR</a></li>
+            <li><a href="/spl/">SPL</a></li>
+          </ul>
         </div>
         <div class="footer-nav">
           <h4>Panduan</h4>
@@ -172,13 +184,20 @@ const defaultOg = `${siteUrl}/images/og-default.jpg`;
             <li><a href="/parfum-pria/tahan-lama/">Tahan Lama</a></li>
             <li><a href="/parfum-pria/terbaik/">Terbaik</a></li>
             <li><a href="/parfum-pria/disukai-wanita/">Disukai Wanita</a></li>
-            <li><a href="/parfum-pria/segar-dan-kalem/">Segar dan Kalem</a></li>
             <li><a href="/blog/">Artikel</a></li>
+          </ul>
+        </div>
+        <div class="footer-nav">
+          <h4>Toko Shopee</h4>
+          <ul>
+            <li><a href="https://shopee.co.id/existenceperfumery" target="_blank" rel="noopener">EXISTENCE</a></li>
+            <li><a href="https://s.shopee.co.id/7VDIyYovCX" target="_blank" rel="noopener">VIOR</a></li>
+            <li><a href="https://s.shopee.co.id/7KuLmCF1hF" target="_blank" rel="noopener">SPL</a></li>
           </ul>
         </div>
       </div>
       <div class="footer-bottom">
-        &copy; {new Date().getFullYear()} Existence Parfum &middot; Extrait de Parfum Indonesia
+        &copy; {new Date().getFullYear()} EXISTENCE · VIOR · SPL &middot; Indonesian Parfum House &middot; Extrait de Parfum
       </div>
     </footer>
   </body>

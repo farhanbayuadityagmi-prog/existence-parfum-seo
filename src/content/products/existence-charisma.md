@@ -5,7 +5,7 @@ brand: "EXISTENCE"
 product: "Charisma"
 image: "existence_charisma.png"
 primary_keyword: "parfum pria segar dan kalem"
-shopeeUrl: "https://shopee.co.id/existenceperfume"
+shopeeUrl: "https://shopee.co.id/existenceperfumery"
 price: "Rp 349.000"
 ---
 

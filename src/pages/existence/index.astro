@@ -1,0 +1,132 @@
+---
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const SHOPEE = "https://shopee.co.id/existenceperfumery";
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Brand",
+  "name": "EXISTENCE",
+  "description": "Extrait de Parfum untuk pria yang ingin diingat. Warm, magnetic, emosional.",
+  "url": "https://existence-parfum-seo.pages.dev/existence/"
+};
+---
+<BaseLayout
+  title="EXISTENCE — Parfum Pria yang Membuat Kamu Diingat | Extrait de Parfum"
+  description="EXISTENCE Extrait de Parfum untuk pria yang percaya kehadiran adalah seni. Charisma, Calm Men, Gentleman's Signature. Warm, magnetic, tahan lama. Rp 349k di Shopee."
+  schema={schema}
+>
+  <nav class="breadcrumb">
+    <a href="/">Beranda</a><span>/</span><strong>EXISTENCE</strong>
+  </nav>
+
+  <!-- HERO -->
+  <section style="text-align:center;padding:56px 0 40px">
+    <p style="font-size:11px;letter-spacing:0.3em;color:var(--gold);font-family:sans-serif;text-transform:uppercase;margin-bottom:14px">
+      EXISTENCE · Warm · Emotional · Magnetic
+    </p>
+    <h1 style="font-size:2.6rem;line-height:1.25;max-width:640px;margin:0 auto 20px">
+      Parfum Pria yang Membuat Kamu<br/><em style="color:var(--gold);font-style:normal">Diingat</em>
+    </h1>
+    <p style="font-size:1.05rem;color:var(--text2);max-width:520px;margin:0 auto 32px">
+      EXISTENCE bukan sekadar parfum. Ini adalah pernyataan bahwa kamu hadir — clean, maskulin, magnetic —
+      tanpa perlu berteriak untuk diperhatikan.
+    </p>
+    <a class="btn" href={SHOPEE} target="_blank" rel="noopener">Lihat Koleksi EXISTENCE di Shopee →</a>
+    <p style="font-size:12px;color:var(--text2);margin-top:14px;font-family:sans-serif">
+      Extrait de Parfum · Konsentrasi tertinggi · Tahan 8–14 jam · Rp 349.000/100ml
+    </p>
+  </section>
+
+  <hr />
+
+  <!-- BRAND STORY -->
+  <section style="max-width:640px;margin:0 auto;padding:32px 0">
+    <p style="font-size:11px;letter-spacing:0.2em;color:var(--gold);font-family:sans-serif;text-transform:uppercase;margin-bottom:12px">The Story</p>
+    <h2 style="font-size:1.5rem;margin-bottom:16px">Kamu Tidak Perlu Menjelaskan Siapa Kamu</h2>
+    <p>
+      Ada pria yang masuk ke ruangan dan langsung terasa — bukan karena ia berteriak, tapi karena ia
+      <em>hadir</em> dengan utuh. Setiap detail di tempatnya. Termasuk aromanya.
+    </p>
+    <p>
+      EXISTENCE lahir dari satu pertanyaan: <strong>bagaimana parfum bisa mencerminkan kehadiran seseorang,
+      bukan sekadar menutupi bau badan?</strong>
+    </p>
+    <p>
+      Jawabannya adalah Extrait de Parfum — konsentrasi tertinggi, base notes yang berkembang di kulit,
+      aroma yang tidak hilang dalam 2 jam tapi menemani sepanjang hari.
+    </p>
+    <blockquote>
+      "Existence is not something you argue for. It's something you demonstrate."<br/>
+      <small style="font-size:12px;font-style:normal;color:var(--gold);letter-spacing:0.1em">FARHAN BAYU ADITYA · FOUNDER EXISTENCE</small>
+    </blockquote>
+  </section>
+
+  <!-- KOLEKSI -->
+  <section>
+    <p style="font-size:11px;letter-spacing:0.2em;color:var(--gold);font-family:sans-serif;text-transform:uppercase;margin-bottom:6px;text-align:center">Koleksi EXISTENCE</p>
+    <h2 style="text-align:center;margin-bottom:4px">Tiga Aroma. Satu Karakter.</h2>
+    <p style="text-align:center;color:var(--text2);margin-bottom:32px;font-size:15px">Pilih berdasarkan momen dan siapa yang ingin kamu proyeksikan hari ini.</p>
+
+    <div class="card-grid">
+      <div class="product-card">
+        <p style="font-size:10px;letter-spacing:0.15em;color:var(--gold);font-family:sans-serif;margin-bottom:8px;text-transform:uppercase">HERO · Daily</p>
+        <h3 style="margin:0 0 10px"><a href="/products/existence-charisma/">EXISTENCE Charisma</a></h3>
+        <p><em>The Essence of Magnetic Presence.</em></p>
+        <p>Clean, maskulin, serbaguna. Untuk pria yang ingin terasa magnetic di momen manapun — dari meeting pagi sampai kencan malam.</p>
+        <p style="font-size:13px;color:var(--text2)">→ Kantor · Daily · Kencan · Semi-formal</p>
+        <div style="margin-top:16px">
+          <a class="btn" href={SHOPEE} target="_blank" rel="noopener" style="font-size:13px;padding:10px 20px">Beli di Shopee →</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <p style="font-size:10px;letter-spacing:0.15em;color:var(--text2);font-family:sans-serif;margin-bottom:8px;text-transform:uppercase">Fresh · Kalem</p>
+        <h3 style="margin:0 0 10px"><a href="/products/existence-calm-men/">EXISTENCE Calm Men</a></h3>
+        <p>Tenang, bersih, terkendali. Untuk pria yang kekuatannya ada di ketenangan — bukan kebisingan.</p>
+        <p style="font-size:13px;color:var(--text2)">→ Kantor · Harian · Outdoor · Iklim tropis</p>
+        <div style="margin-top:16px">
+          <a class="btn" href={SHOPEE} target="_blank" rel="noopener" style="font-size:13px;padding:10px 20px">Beli di Shopee →</a>
+        </div>
+      </div>
+
+      <div class="product-card">
+        <p style="font-size:10px;letter-spacing:0.15em;color:var(--text2);font-family:sans-serif;margin-bottom:8px;text-transform:uppercase">Signature · Formal</p>
+        <h3 style="margin:0 0 10px"><a href="/products/existence-gentlemans-signature/">Gentleman's Signature</a></h3>
+        <p>Rapi, dewasa, tidak bisa dikompromikan. Untuk lingkungan profesional dan gaya hidup premium yang serius.</p>
+        <p style="font-size:13px;color:var(--text2)">→ Formal · Meeting · Premium daily</p>
+        <div style="margin-top:16px">
+          <a class="btn" href={SHOPEE} target="_blank" rel="noopener" style="font-size:13px;padding:10px 20px">Beli di Shopee →</a>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <hr />
+
+  <!-- WHY EXISTENCE -->
+  <section style="max-width:640px;margin:0 auto">
+    <h2>Siapa yang Cocok dengan EXISTENCE?</h2>
+    <div class="card">
+      <p>EXISTENCE adalah pilihan tepat jika kamu:</p>
+      <ul>
+        <li>Lebih suka aroma yang terasa <strong>personal dan hangat</strong>, bukan dingin dan kaku</li>
+        <li>Ingin parfum yang jadi <strong>bagian dari identitas</strong>, bukan sekadar aksesori</li>
+        <li>Percaya bahwa kesan pertama dibentuk oleh detail kecil yang konsisten</li>
+        <li>Sedang membangun <strong>personal brand</strong> — di kantor, di kehidupan sosial, atau online</li>
+      </ul>
+    </div>
+    <p>Kalau kamu lebih analitis dan ingin memahami formula di balik aroma, lihat <a href="/spl/">SPL</a>.
+    Kalau kamu membangun status dengan presisi dan kontrol, lihat <a href="/vior/">VIOR</a>.</p>
+  </section>
+
+  <!-- CTA -->
+  <div class="cta-box">
+    <p style="font-size:11px;letter-spacing:0.2em;color:var(--gold);font-family:sans-serif;margin-bottom:12px">EXISTENCE · EXTRAIT DE PARFUM</p>
+    <h2 style="color:var(--gold);margin-top:0">Mulai dengan Charisma</h2>
+    <p>Produk paling serbaguna dari koleksi EXISTENCE. Aroma clean dan magnetic yang cocok untuk siapapun yang ingin hadir lebih berkesan.</p>
+    <a class="btn" href={SHOPEE} target="_blank" rel="noopener">Cari EXISTENCE di Shopee →</a>
+    <p style="font-size:11px;color:var(--text2);margin-top:14px;font-family:sans-serif">
+      shopee.co.id/existenceperfumery · Original · Garansi Kepuasan
+    </p>
+  </div>
+
+</BaseLayout>
