@@ -1,0 +1,31 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+export async function getStaticPaths() {
+  const posts = await getCollection('blog');
+  return posts.map((post) => ({ params: { slug: post.id }, props: { post } }));
+}
+const { post } = Astro.props;
+const { Content } = await render(post);
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "Article",
+  "headline": post.data.title,
+  "description": post.data.description,
+  "author": { "@type": "Organization", "name": "Existence Parfum" },
+  "publisher": { "@type": "Organization", "name": "Existence Parfum" }
+};
+---
+<BaseLayout title={post.data.title} description={post.data.description} schema={schema}>
+  <nav class="breadcrumb">
+    <a href="/">Beranda</a><span>/</span><a href="/blog/">Blog</a><span>/</span><strong>{post.data.title}</strong>
+  </nav>
+  <article>
+    <Content />
+  </article>
+  <div class="cta-box" style="margin-top:48px">
+    <h2 style="color:var(--gold);margin-top:0">Temukan parfummu di Shopee</h2>
+    <p>Extrait de Parfum original. Tahan lama, dikemas rapi, dikirim hari ini.</p>
+    <a class="btn" href="https://shopee.co.id/existenceperfume" target="_blank" rel="noopener">Lihat Koleksi →</a>
+  </div>
+</BaseLayout>

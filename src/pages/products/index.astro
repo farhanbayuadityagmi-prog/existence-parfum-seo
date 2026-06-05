@@ -1,0 +1,56 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const products = await getCollection('products');
+---
+<BaseLayout
+  title="Koleksi Parfum — Existence, VIOR, dan SPL Perfumery"
+  description="Semua koleksi parfum pria premium dari Existence, VIOR, dan SPL Perfumery. Extrait de Parfum Indonesia berkualitas tinggi."
+>
+  <nav class="breadcrumb">
+    <a href="/">Beranda</a><span>/</span><strong>Produk</strong>
+  </nav>
+  <section class="hero">
+    <h1>Koleksi Lengkap</h1>
+    <p class="lead">Tiga brand, satu misi: parfum extrait de parfum yang membantu kamu hadir lebih berkesan.</p>
+  </section>
+
+  <h2>EXISTENCE</h2>
+  <div class="card-grid">
+    {products.filter(p => p.data.brand === 'EXISTENCE').map((p) => (
+      <div class="product-card">
+        {p.data.image && <img src={`/images/products/${p.data.image}`} alt={p.data.title} loading="lazy" />}
+        <h3><a href={`/products/${p.id}/`}>{p.data.title}</a></h3>
+        <p>{p.data.description}</p>
+      </div>
+    ))}
+  </div>
+
+  <h2>VIOR</h2>
+  <div class="card-grid">
+    {products.filter(p => p.data.brand === 'VIOR').map((p) => (
+      <div class="product-card">
+        {p.data.image && <img src={`/images/products/${p.data.image}`} alt={p.data.title} loading="lazy" />}
+        <h3><a href={`/products/${p.id}/`}>{p.data.title}</a></h3>
+        <p>{p.data.description}</p>
+      </div>
+    ))}
+  </div>
+
+  <h2>SPL Perfumery</h2>
+  <div class="card-grid">
+    {products.filter(p => p.data.brand === 'SPL').map((p) => (
+      <div class="product-card">
+        {p.data.image && <img src={`/images/products/${p.data.image}`} alt={p.data.title} loading="lazy" />}
+        <h3><a href={`/products/${p.id}/`}>{p.data.title}</a></h3>
+        <p>{p.data.description}</p>
+      </div>
+    ))}
+  </div>
+
+  <div class="cta-box">
+    <h2 style="color:var(--gold);margin-top:0">Semua tersedia di Shopee</h2>
+    <p>Extrait de Parfum original. Dikirim hari ini.</p>
+    <a class="btn" href="https://shopee.co.id/existenceperfume" target="_blank" rel="noopener">Beli di Shopee →</a>
+  </div>
+</BaseLayout>

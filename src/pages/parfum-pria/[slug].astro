@@ -1,0 +1,23 @@
+---
+import { getCollection, render } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+export async function getStaticPaths() {
+  const pages = await getCollection('seo');
+  return pages.map((page) => ({ params: { slug: page.id }, props: { page } }));
+}
+const { page } = Astro.props;
+const { Content } = await render(page);
+---
+<BaseLayout title={page.data.title} description={page.data.description}>
+  <nav class="breadcrumb">
+    <a href="/">Beranda</a><span>/</span><a href="/parfum-pria/">Parfum Pria</a><span>/</span><strong>{page.data.title}</strong>
+  </nav>
+  <article>
+    <Content />
+  </article>
+  <div class="cta-box" style="margin-top:48px">
+    <h2 style="color:var(--gold);margin-top:0">Temukan parfummu di Shopee</h2>
+    <p>Extrait de Parfum original. Tahan lama, dikemas rapi, dikirim hari ini.</p>
+    <a class="btn" href="https://shopee.co.id/existenceperfume" target="_blank" rel="noopener">Lihat Koleksi →</a>
+  </div>
+</BaseLayout>

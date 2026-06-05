@@ -1,0 +1,86 @@
+---
+import BaseLayout from '../layouts/BaseLayout.astro';
+const schema = {
+  "@context": "https://schema.org",
+  "@type": "WebSite",
+  "name": "Existence Parfum",
+  "url": "https://existence-parfum.pages.dev",
+  "potentialAction": {
+    "@type": "SearchAction",
+    "target": "https://existence-parfum.pages.dev/?q={search_term_string}",
+    "query-input": "required name=search_term_string"
+  }
+};
+---
+<BaseLayout
+  title="Parfum Pria Terbaik — Panduan Lengkap Memilih Aroma yang Tepat"
+  description="Panduan parfum pria untuk aroma clean, maskulin, dan tahan lama. Temukan parfum yang sesuai gaya, situasi, dan kepribadianmu."
+  schema={schema}
+>
+  <section class="hero">
+    <h1>Parfum Pria: Aroma yang Membangun Kesan, Bukan Sekadar Wangi</h1>
+    <p class="lead">Pria yang diingat bukan hanya karena penampilannya. Aroma yang tepat adalah detail kecil yang bicara sebelum kamu membuka mulut.</p>
+  </section>
+
+  <hr />
+
+  <section>
+    <h2>Cari berdasarkan kebutuhanmu</h2>
+    <div class="card-grid">
+      <div class="product-card">
+        <h3><a href="/parfum-pria/tahan-lama/">Parfum Pria Tahan Lama</a></h3>
+        <p>Rekomendasi parfum extrait de parfum yang aromasnya bertahan seharian tanpa perlu semprot ulang.</p>
+      </div>
+      <div class="product-card">
+        <h3><a href="/parfum-pria/terbaik/">Parfum Pria Terbaik</a></h3>
+        <p>Pilihan parfum pria terbaik yang banyak direkomendasikan untuk pria Indonesia modern.</p>
+      </div>
+      <div class="product-card">
+        <h3><a href="/parfum-pria/disukai-wanita/">Parfum Pria yang Disukai Wanita</a></h3>
+        <p>Aroma clean dan maskulin yang memberi kesan nyaman, tidak berlebihan, dan mudah diingat.</p>
+      </div>
+      <div class="product-card">
+        <h3><a href="/parfum-pria/segar-dan-kalem/">Parfum Pria Segar dan Kalem</a></h3>
+        <p>Pilihan untuk kamu yang ingin aroma ringan, rapi, dan cocok dipakai dari pagi hingga malam.</p>
+      </div>
+    </div>
+  </section>
+
+  <section>
+    <h2>Produk unggulan</h2>
+    <div class="card-grid">
+      <div class="product-card">
+        <img src="/images/products/existence_charisma.png" alt="Existence Charisma Extrait de Parfum" loading="lazy" />
+        <h3><a href="/products/existence-charisma/">Existence Charisma</a></h3>
+        <p>The Essence of Magnetic Presence. Aroma clean, tenang, dan maskulin.</p>
+      </div>
+      <div class="product-card">
+        <img src="/images/products/existence_calm_men.png" alt="Existence Calm Men Extrait de Parfum" loading="lazy" />
+        <h3><a href="/products/existence-calm-men/">Existence Calm Men</a></h3>
+        <p>Aroma kalem untuk pria yang ingin terlihat tenang, bersih, dan terkendali.</p>
+      </div>
+      <div class="product-card">
+        <img src="/images/products/vior_desired_man.png" alt="VIOR Desired Man Extrait de Parfum" loading="lazy" />
+        <h3><a href="/products/vior-desired-man/">VIOR Desired Man</a></h3>
+        <p>Untuk pria yang ingin terasa lebih desirable lewat detail kecil yang rapi.</p>
+      </div>
+    </div>
+    <p style="text-align:center;margin-top:8px"><a href="/products/">Lihat semua produk →</a></p>
+  </section>
+
+  <section>
+    <h2>Artikel terbaru</h2>
+    <ul>
+      <li><a href="/blog/cara-pakai-parfum-agar-tahan-lama/">Cara Pakai Parfum agar Tahan Lama untuk Pria</a></li>
+      <li><a href="/blog/parfum-pria-tahan-lama-24-jam/">Parfum Pria Tahan Lama 24 Jam: Apakah Itu Mungkin?</a></li>
+      <li><a href="/blog/parfum-pria-terbaik-2025/">Parfum Pria Terbaik 2025: Pilihan untuk Berbagai Situasi</a></li>
+      <li><a href="/blog/parfum-pria-kalem/">Parfum Pria Kalem: Aroma untuk Kesan Tenang dan Rapi</a></li>
+    </ul>
+  </section>
+
+  <div class="cta-box">
+    <h2 style="color:var(--gold);margin-top:0">Temukan parfummu di Shopee</h2>
+    <p>Extrait de Parfum konsentrasi tinggi. Tahan lama, original, dan dikemas dengan rapi.</p>
+    <a class="btn" href="https://shopee.co.id/existenceperfume" target="_blank" rel="noopener">Lihat di Shopee →</a>
+  </div>
+</BaseLayout>

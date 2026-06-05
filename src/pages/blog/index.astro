@@ -1,0 +1,26 @@
+---
+import { getCollection } from 'astro:content';
+import BaseLayout from '../../layouts/BaseLayout.astro';
+const posts = await getCollection('blog');
+posts.sort((a, b) => a.data.title.localeCompare(b.data.title));
+---
+<BaseLayout
+  title="Blog Parfum Pria — Tips, Panduan, dan Rekomendasi"
+  description="Artikel tentang parfum pria: cara memilih, cara memakai, rekomendasi terbaik, dan tips grooming untuk pria Indonesia modern."
+>
+  <nav class="breadcrumb">
+    <a href="/">Beranda</a><span>/</span><strong>Blog</strong>
+  </nav>
+  <section class="hero">
+    <h1>Blog: Tips dan Panduan Parfum Pria</h1>
+    <p class="lead">Dari cara memakai yang benar hingga rekomendasi berdasarkan situasi — semua yang perlu kamu tahu tentang parfum pria.</p>
+  </section>
+  <div class="card-grid">
+    {posts.map((post) => (
+      <div class="product-card">
+        <h3><a href={`/blog/${post.id}/`}>{post.data.title}</a></h3>
+        <p>{post.data.description}</p>
+      </div>
+    ))}
+  </div>
+</BaseLayout>
